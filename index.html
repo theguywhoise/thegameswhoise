@@ -37,7 +37,8 @@
     const games = [
       { id: '1v1', title: '1v1.LOL', description: 'Build, battle, and outplay your opponent.', href: 'play.html?game=1v1', icon: '⚔️', available: true },
       { id: 'minecraft', title: 'Minceraft fixed', description: 'A blocky adventure awaits.', href: 'play.html?game=minecraft', icon: '🧱', available: true },
-      ...Array.from({ length: 38 }, (_, index) => ({ id: `slot-${index + 3}`, title: `Game slot ${index + 3}`, description: 'More games are on the way.', icon: '✦', available: false }))
+      { id: 'cookieclicker', title: 'Cookie Clicker', description: 'Bake cookies and build your cookie empire.', href: 'play.html?game=cookieclicker', icon: '🍪', available: true },
+      ...Array.from({ length: 37 }, (_, index) => ({ id: `slot-${index + 4}`, title: `Game slot ${index + 4}`, description: 'More games are on the way.', icon: '✦', available: false }))
     ];
     const grid = document.getElementById('games-grid');
     const search = document.getElementById('game-search');

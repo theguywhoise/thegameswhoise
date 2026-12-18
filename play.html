@@ -15,7 +15,7 @@
   <a class="home" href="index.html" aria-label="Home"><img src="logo.png" alt=""></a>
   <div class="watermark">thegameswhoise</div>
   <script>
-    const sources={"1v1":"1v1.html","minecraft":"Minceraft%20fixed.html"};
+    const sources={"1v1":"1v1.html","minecraft":"Minceraft%20fixed.html","cookieclicker":"cookieclicker.html"};
     const selected=new URLSearchParams(location.search).get('game');
     const source=sources[selected];
     if(source){document.getElementById('game').src=source;}else{document.body.innerHTML='<p style="color:white;font:16px system-ui;padding:24px">Game not found. <a style="color:#c3b4ff" href="index.html">Return home</a></p>';}
